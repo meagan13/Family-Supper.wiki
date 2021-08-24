@@ -41,7 +41,7 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
-| amt           | int       |  not nullable         |
+| amt           | int       |          |
 | measurement_id| int       |           |
 | ingredient_name | varchar |  not nullable         |
 | recipe_id     | int       |  not nullable         |
