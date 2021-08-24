@@ -13,5 +13,5 @@
 # All Categories
 ![](https://imgur.com/XbAioiz.png)
 
-# All Recipes Per Category
+# All Recipes By Category
 ![](https://imgur.com/jyESkWD.png)
