@@ -11,6 +11,10 @@
 | createdAt     | timestamp |                       |
 | updatedAt     | timestamp |                       |
 
+* A user has many recipes
+* A user has many memories
+
+
 ## Recipes
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -22,8 +26,14 @@
 | card_img      | text      |                       |
 | category_id   | int       |  not nullable         |
 | user_id       | int       |  not nullable         |
-| createdAt      | timestamp |                       |
+| createdAt      | timestamp |                      |
 | updatedAt     | timestamp |                       |
+
+* A recipe has many ingredients
+* A recipe has many directions
+* A recipe has many memories
+* A recipe belongs to a user
+* A recipe belongs to a category
 
 ## Ingredients
 | column name   | data type | details               |
@@ -36,6 +46,8 @@
 | createdAt     | timestamp |                       |
 | updatedAt     | timestamp |                       |
 
+* An ingredient belongs to a recipe
+
 ## Directions
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -46,11 +58,15 @@
 | createdAt     | timestamp |                       |
 | updatedAt     | timestamp |                       |
 
+* A direction belongs to a recipe
+
 ## Categories
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
 | cat_name      | varchar   |  not nullable         |
+
+* A category has many recipes
 
 ## Memories 
 | column name   | data type | details               |
@@ -61,5 +77,8 @@
 | recipe_id     | int       |  not nullable         |
 | createdAt     | timestamp |                       |
 | updatedAt     | timestamp |                       |
+
+* A memory belongs to a user
+* A memory belongs to a recipe
 
 
