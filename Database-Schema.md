@@ -42,7 +42,7 @@
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
 | amt           | int       |  not nullable         |
-| measurement_id| int       |  not nullable         |
+| measurement_id| int       |           |
 | ingredient_name | varchar |  not nullable         |
 | recipe_id     | int       |  not nullable         |
 | createdAt     | timestamp |                       |
