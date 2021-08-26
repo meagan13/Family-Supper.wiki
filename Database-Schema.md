@@ -21,11 +21,11 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
-| title         | varchar   |  not nullable         |
-| author        | varchar   |  not nullable         |
-| description   | text      |  not nullable         |
-| food_img      | text      |                       |
-| card_img      | text      |                       |
+| title         | string    |  not nullable         |
+| author        | string    |  not nullable         |
+| description   | string    |  not nullable         |
+| food_img      | string    |                       |
+| card_img      | string    |                       |
 | category_id   | int       |  not nullable         |
 | user_id       | int       |  not nullable         |
 | createdAt      | timestamp |                      |
@@ -38,15 +38,15 @@
 * A recipe belongs to a category
 
 ## Ingredients
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | serial    |  primary key          |
-| amt           | int       |          |
-| measurement_id| int       |           |
-| ingredient_name | varchar |  not nullable         |
-| recipe_id     | int       |  not nullable         |
-| createdAt     | timestamp |                       |
-| updatedAt     | timestamp |                       |
+| column name   | data type | details                 |
+|-----------------|-----------|-----------------------|
+| id              | serial    |  primary key          |
+| amt             | float     |                       |
+| measurement_id  | int       |                       |
+| ingredient_name | string |  not nullable            |
+| recipe_id       | int       |  not nullable         |
+| createdAt       | timestamp |                       |
+| updatedAt       | timestamp |                       |
 
 * An ingredient belongs to a recipe
 
@@ -66,7 +66,7 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
-| cat_name      | varchar   |  not nullable         |
+| cat_name      | string    |  not nullable         |
 
 * A category has many recipes
 
@@ -75,7 +75,7 @@
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
 | user_id       | int       |  not nullable         |
-| memory_text   | text      |  not nullable         |
+| memory_text   | string    |  not nullable         |
 | recipe_id     | int       |  not nullable         |
 | createdAt     | timestamp |                       |
 | updatedAt     | timestamp |                       |
@@ -83,4 +83,10 @@
 * A memory belongs to a user
 * A memory belongs to a recipe
 
+## Units
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | serial    |  primary key          |
+| unit_name     | string    |                       |
 
+* A unit has many ingredients
