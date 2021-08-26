@@ -5,9 +5,9 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
-| username      | varchar   |  not nullable, unique |
+| username      | string    |  not nullable, unique |
 | email         | string    |  not nullable, unique |
-| hashedPassword| varchar   |  not nullable         |
+| hashedPassword| string    |  not nullable         |
 | img_url       | text      |  not nullable         |
 | bio           | text      |  not nullable         |
 | createdAt     | timestamp |                       |
