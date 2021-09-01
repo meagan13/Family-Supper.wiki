@@ -1,4 +1,4 @@
-![](https://imgur.com/engkk9I.png)
+![](https://live.staticflickr.com/65535/51418317069_6b78fa8275_o.png)
 
 ## Users
 
@@ -7,8 +7,8 @@
 | id            | serial    |  primary key          |
 | username      | string    |  not nullable, unique |
 | email         | string    |  not nullable, unique |
-| hashedPassword| string    |  not nullable         |
-| img_url       | text      |  not nullable         |
+| password      | string    |  not nullable         |
+| imgUrl        | text      |  not nullable         |
 | bio           | text      |  not nullable         |
 | createdAt     | timestamp |                       |
 | updatedAt     | timestamp |                       |
@@ -28,7 +28,7 @@
 | card_img      | string    |                       |
 | category_id   | int       |  not nullable         |
 | user_id       | int       |  not nullable         |
-| createdAt      | timestamp |                      |
+| createdAt     | timestamp |                      |
 | updatedAt     | timestamp |                       |
 
 * A recipe has many ingredients
@@ -42,8 +42,8 @@
 |-----------------|-----------|-----------------------|
 | id              | serial    |  primary key          |
 | amt             | float     |                       |
-| measurement_id  | int       |                       |
-| ingredient_name | string |  not nullable            |
+| measurement     | string    |                       |
+| ingredient_name | string    |  not nullable            |
 | recipe_id       | int       |  not nullable         |
 | createdAt       | timestamp |                       |
 | updatedAt       | timestamp |                       |
@@ -82,11 +82,3 @@
 
 * A memory belongs to a user
 * A memory belongs to a recipe
-
-## Units
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | serial    |  primary key          |
-| unit_name     | string    |                       |
-
-* A unit has many ingredients
