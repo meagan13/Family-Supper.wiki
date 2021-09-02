@@ -122,4 +122,4 @@ I am forever grateful to the generous and talented community of software enginee
 
 To my incredible husband and partner in life, Josh Fletcher. Thank you for believing in me, being patient with me, and strongly encouraging me to "go on an' git". You're my favorite.
 
-To my parents, grandparents, and mother-in-law who celebrate and comfort me time and time again. Thank you for your love and your example.
+To my parents, grandparents, and mother-in-law who stand alongside me during my wins and my losses time and time again. Thank you for your love and your example.
