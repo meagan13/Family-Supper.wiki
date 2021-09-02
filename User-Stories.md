@@ -58,7 +58,7 @@ When I click on a recipe from either the home page or my profile, I will be able
 I will not be able to edit or delete memories that I myself have not created
 
 
-# Profile
+# Profile (Future Feature)
 As a logged-in user, I want to be able to see my user information and the recipes and memories that I have posted across the site in one convenient location.
 
 ## Acceptance Criteria:
