@@ -8,10 +8,25 @@ Family Supper is an app where families can preserve and share hand-written recip
 | ----------------- |
 | 1. [Features](#features) |
 | 2. [Installation](#installation) |
-| 3. [Highlighted Code Snippets](#highlighted-code-snippets) |
-| 4. [Future Features](#future-features) |
-| 5. [Contact](#contact) |
-| 6. [Special Thanks](#special-thanks) |
+| 3. [Backend Overview](#backend-overview)
+| 4. [Frontend Overview](#frontend-overview)
+| 5. [Highlighted Code Snippets](#highlighted-code-snippets) |
+| 6. [Future Features](#future-features) |
+| 7. [Contact Information](#contact-information) |
+| 8. [Special Thanks](#special-thanks) |
+
+## Features
+### Sign In, Sign Up, and Demo
+* **All users** have the option to sign into an existing account or to create an account.
+* The **Demo** option gives the user full access to the site without having to create an account or log into the site.
+
+### Recipes
+* **Logged-out users** are able to view all recipes posted to the website by all registered users. They are not able to create, edit, or delete recipes.
+* **Logged-in users** are also able to create recipes, and users who create recipes can also edit or delete those recipes. 
+
+### Memories
+* **Logged-out users** are able to view all memories shared about specific recipes. They are not able to add, edit, or delete memories.
+* **Logged-in users** are also able to create memories from an individual recipe page. Logged-in users are able to edit or delete memories they have posted.
 
 ## Technologies
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/-JavaScript-F7DF1E?logo=JavaScript&logoColor=333333" /></a>
@@ -24,19 +39,11 @@ Family Supper is an app where families can preserve and share hand-written recip
 * <a href="https://flask.palletsprojects.com/"><img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" /></a>
 * <a href="https://www.heroku.com/home"><img src="https://img.shields.io/badge/Heroku-430098?style=flat&logo=heroku&logoColor=white" /></a>
 
-## Features
+## Backend Overview
+The backend of Family Supper was created using Flask and WTForms. Flask was an ideal choice for its compatibility with the latest technologies, proven performance, and flexibility. WTForms allows for the use of csrfProtection of user data and built-in data validations. 
 
-### Sign In, Sign Up, and Demo
-* **All users** have the option to sign into an existing account or to create an account.
-* The **Demo** option gives the user full access to the site without having to create an account or log into the site.
-
-### Recipes
-* **Logged-out users** are able to view all recipes posted to the website by all registered users. They are not able to create, edit, or delete recipes.
-* **Logged-in users** are also able to create recipes, and users who create recipes can also edit or delete those recipes. 
-
-### Memories
-* **Logged-out users** are able to view all memories shared about specific recipes. They are not able to add, edit, or delete memories.
-* **Logged-in users** are also able to create memories from an individual recipe page. Logged-in users are able to edit or delete memories they have posted.
+## Frontend Overview
+The frontend of Family Supper was created using React and Redux to provide easy access to data store and state. Redux wraps the state in a store that listens for updates and then updates code that depends on changes in that state. React is beneficial for its ability to create re-usable components.
 
 ## Installation
 To build/run project locally, please follow these steps:
@@ -111,3 +118,9 @@ There are a number of exciting features on the horizon for Family Supper. Please
 <a href="https://github.com/meagan13"><img src="https://image.flaticon.com/icons/png/512/25/25231.png" height="33" align="middle" /></a>
 <a href="mailto:meagan.h.smith@gmail.com"><img src="https://img.icons8.com/dotty/80/000000/email.png" height="38" align="middle" /></a>
 
+## Special Thanks
+I am forever grateful to the generous and talented community of software engineers who supported me through many coding jams and face-palm moments. I am proud and honored to know you, [Andrew](https://github.com/andru17urdna), [Henry](https://github.com/hnrywltn), [Pierre](https://github.com/TheGuilbotine), [Lema](https://github.com/lemlooma), [Simon](https://github.com/Simonvargas), [Michelle](https://github.com/michellekontoff), [Nico](https://github.com/nicopierson), [John](https://github.com/Jomix-13), [Manna](https://github.com/makon57), [Monte](https://github.com/theflaggship), [Jacob](https://github.com/WellerJay118), [Daniel](https://github.com/danielmay1994), [Jubin](https://github.com/Jubintgh), [Irina](https://github.com/IrinaAmzashvili), [Torrell](https://github.com/tkenned2020), and [Kagen](https://github.com/KagenLH). I truly would not have made it this far without you.
+
+To my incredible husband and partner in life, Josh Fletcher. Thank you for believing in me, being patient with me, and strongly encouraging me to "go on an' git". You're my favorite.
+
+To my parents, grandparents, and mother-in-law who celebrate and comfort me time and time again. Thank you for your love and your example.
