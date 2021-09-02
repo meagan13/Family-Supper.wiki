@@ -38,10 +38,6 @@ Family Supper is an app where families can preserve and share hand-written recip
 * **Logged-out users** are able to view all memories shared about specific recipes. They are not able to add, edit, or delete memories.
 * **Logged-in users** are also able to create memories from an individual recipe page. Logged-in users are able to edit or delete memories they have posted.
 
-### Profile
-* **Logged-out users** do not have access to a profile page.
-* **Logged-in users **are able to view their own profile page. The profile page includes the user's username, image, bio, recipes they have create and memories they have created.
-
 ## Installation
 To build/run project locally, please follow these steps:
 
@@ -100,3 +96,18 @@ npm start
 
 ## Highlighted Code Snippets
 * next/previous buttons
+
+## Future Features
+There are a number of exciting features on the horizon for Family Supper. Please visit again to find:
+* **User Profile**: displays a logged-in user's information, including the recipes and memories that they have posted
+* **Category Filter**: allows users to selected a specific category and see all recipes classified by that category
+* **Edit/Delete Ingredients and Directions**: users will be able to edit or delete the ingredients or directions of a recipe
+* **Family Members**: limit access to only members of your family, allowing for more privacy and closer sharing
+* **Search Bar**: search for recipes, categories, family member users, and more
+
+## Contact Information
+### Meagan Smith
+<a href="https://www.linkedin.com/in/meaganhsmith/"><img src="https://cdn3.iconfinder.com/data/icons/free-social-icons/67/linkedin_circle_black-512.png" height="35" align="middle" /></a>
+<a href="https://github.com/meagan13"><img src="https://image.flaticon.com/icons/png/512/25/25231.png" height="33" align="middle" /></a>
+<a href="mailto:meagan.h.smith@gmail.com"><img src="https://img.icons8.com/dotty/80/000000/email.png" height="35" align="middle" /></a>
+
