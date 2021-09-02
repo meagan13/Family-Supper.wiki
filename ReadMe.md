@@ -107,7 +107,7 @@ There are a number of exciting features on the horizon for Family Supper. Please
 
 ## Contact Information
 ### Meagan Smith
-<a href="https://www.linkedin.com/in/meaganhsmith/"><img src="https://cdn3.iconfinder.com/data/icons/free-social-icons/67/linkedin_circle_black-512.png" height="35" align="middle" /></a>
+<a href="https://www.linkedin.com/in/meaganhsmith/"><img src="https://cdn3.iconfinder.com/data/icons/free-social-icons/67/linkedin_circle_black-512.png" height="38" align="middle" /></a>
 <a href="https://github.com/meagan13"><img src="https://image.flaticon.com/icons/png/512/25/25231.png" height="33" align="middle" /></a>
-<a href="mailto:meagan.h.smith@gmail.com"><img src="https://img.icons8.com/dotty/80/000000/email.png" height="35" align="middle" /></a>
+<a href="mailto:meagan.h.smith@gmail.com"><img src="https://img.icons8.com/dotty/80/000000/email.png" height="38" align="middle" /></a>
 
