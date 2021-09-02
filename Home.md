@@ -1,4 +1,4 @@
-https://family-supper.herokuapp.com
+Family Supper by Meagan Smith: https://family-supper.herokuapp.com
 
 # ReadMe
 An overview of technologies used, features, future features, and special thanks can be found [here](https://github.com/meagan13/Family-Supper/wiki/ReadMe).
