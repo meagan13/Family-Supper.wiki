@@ -10,10 +10,9 @@ Family Supper is an app where families can preserve and share hand-written recip
 | 2. [Installation](#installation) |
 | 3. [Backend Overview](#backend-overview)
 | 4. [Frontend Overview](#frontend-overview)
-| 5. [Highlighted Code Snippets](#highlighted-code-snippets) |
-| 6. [Future Features](#future-features) |
-| 7. [Contact Information](#contact-information) |
-| 8. [Special Thanks](#special-thanks) |
+| 5. [Future Features](#future-features) |
+| 6. [Contact Information](#contact-information) |
+| 7. [Special Thanks](#special-thanks) |
 
 ## Features
 ### Sign In, Sign Up, and Demo
