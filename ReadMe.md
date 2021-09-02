@@ -115,7 +115,7 @@ There are a number of exciting features on the horizon for Family Supper. Please
 ### Meagan Smith
 <a href="https://www.linkedin.com/in/meaganhsmith/"><img src="https://cdn3.iconfinder.com/data/icons/free-social-icons/67/linkedin_circle_black-512.png" height="38" align="middle" /></a>
 <a href="https://github.com/meagan13"><img src="https://image.flaticon.com/icons/png/512/25/25231.png" height="33" align="middle" /></a>
-<a href="mailto:meagan.h.smith@gmail.com"><img src="https://img.icons8.com/dotty/80/000000/email.png" height="38" align="middle" /></a>
+<a href="mailto:meagan.h.smith@gmail.com"><img src="https://img.icons8.com/dotty/80/000000/email.png" height="40" align="middle" /></a>
 
 ## Special Thanks
 I am forever grateful to the generous and talented community of software engineers who supported me through many coding jams and face-palm moments. I am proud and honored to know you, [Andrew](https://github.com/andru17urdna), [Henry](https://github.com/hnrywltn), [Pierre](https://github.com/TheGuilbotine), [Lema](https://github.com/lemlooma), [Simon](https://github.com/Simonvargas), [Michelle](https://github.com/michellekontoff), [Nico](https://github.com/nicopierson), [John](https://github.com/Jomix-13), [Manna](https://github.com/makon57), [Monte](https://github.com/theflaggship), [Jacob](https://github.com/WellerJay118), [Daniel](https://github.com/danielmay1994), [Jubin](https://github.com/Jubintgh), [Irina](https://github.com/IrinaAmzashvili), [Justice](https://github.com/jujmart), [Torrell](https://github.com/tkenned2020), and [Kagen](https://github.com/KagenLH). 
