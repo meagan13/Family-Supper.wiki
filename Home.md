@@ -14,4 +14,9 @@ Family Supper offers users the opportunity to share family recipes and their mem
 # Wireframes
 Outlines of each page of Family Supper can be found [here](https://github.com/meagan13/Family-Supper/wiki/Wireframes). 
 
+# API Backend Routes
+A list of api backend routes used can be found [here](https://github.com/meagan13/Family-Supper/wiki/API-Routes).
+
+# Front-end Routes
+A list of front-end routes used can be found [here](https://github.com/meagan13/Family-Supper/wiki/Front-end-Routes).
 
