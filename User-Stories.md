@@ -36,11 +36,10 @@ As a logged-in user, I want to be able to create, read, update/edit, or delete a
 
 ## Acceptance Criteria:
 * I will be able to scroll through all recipes on the homepage.
-* I will also be able to click the “Categories” link in the navigation bar to view recipes by category.
 * When I click on the “Create a Recipe” link in the navigation bar I am redirected to a form where I can submit a new recipe.
 * After I submit my recipe, I will be redirected to the home page, where my recently-submitted recipe should appear.
 * If I want to edit or delete my recipe, I will click on the recipe from either the home page or my profile page and click edit or delete.
-* I will not be able to edit or delete recipes or memories that I myself have not created.
+* I will not be able to edit or delete recipes that I myself have not created.
 
 
 # Memories
@@ -53,9 +52,9 @@ As a logged-out user, I want to be able to see all memories shared on the websit
 As a logged-in user, I want to be able to create, read, update/edit, or delete a memory that I have posted.
 
 ## Acceptance Criteria:
-Memories will be associated with recipes
-When I click on a recipe from either the home page or my profile, I will be able to click a button to edit or delete memories that I have created
-I will not be able to edit or delete memories that I myself have not created
+* Memories will be associated with recipes
+* When I click on a recipe from either the home page or my profile, I will be able to click a button to edit or delete memories that I have created
+* I will not be able to edit or delete memories that I myself have not created
 
 
 # Profile (Future Feature)
@@ -63,6 +62,6 @@ As a logged-in user, I want to be able to see my user information and the recipe
 
 ## Acceptance Criteria:
 * After I have logged in, I will see a link to my profile in the navigation bar
-* When I click on that link, I will be directed to a page that displays my profile image, username, bio, and all of the recipe and memories that I have posted
-* If I click on a recipe or memory listed in my profile I will be redirected to the associated recipe
+* When I click on that link, I will be directed to a page that displays my profile image, username, bio, and all of the recipe that I have posted
+* If I click on a recipe listed in my profile I will be redirected to the associated recipe's page
 
