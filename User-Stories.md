@@ -57,7 +57,7 @@ As a logged-in user, I want to be able to create, read, update/edit, or delete a
 * I will not be able to edit or delete memories that I myself have not created
 
 
-# Profile (Future Feature)
+# Profile
 As a logged-in user, I want to be able to see my user information and the recipes and memories that I have posted across the site in one convenient location.
 
 ## Acceptance Criteria:
